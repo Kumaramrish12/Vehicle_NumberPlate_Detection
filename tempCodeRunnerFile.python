@@ -1,0 +1,8 @@
+import cv2
+
+cap = cv2.VideoCapture("sample_video.mp4")  # adjust path if needed
+
+if not cap.isOpened():
+    print("❌ Could not open video file.")
+else:
+    print("✅ Video file opened successfully.")
